@@ -1,0 +1,6 @@
+node_modules/
+
+/ecommerse-website/
+/restaurent-app/
+/restaurent-website/
+/.env
